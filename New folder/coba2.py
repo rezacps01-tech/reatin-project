@@ -307,9 +307,9 @@ def laporan_keuntungan():
     while True:
         os.system('cls')
         print("==== LAPORAN KEUNTUNGAN ====")
-        print("1. Laporan Per Produk")
+        print("1. Laporan Keuntungan Produk")
         print("2. Laporan Per Periode")
-        print("3. Laporan Keseluruhan")
+        print("3. Total Keseluruhan")
         print("4. Kembali")
 
         pilihan = input("Pilih menu (1/2/3/4): ")
